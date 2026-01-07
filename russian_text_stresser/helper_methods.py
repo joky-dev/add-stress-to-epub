@@ -5,23 +5,20 @@ from spacy.tokens import Token
 
 
 def load_spacy_full(large_model: bool = False) -> Language:
-    bundle_dir = Path(__file__).parent.absolute()
     if large_model:
-        return load(bundle_dir / "ru_core_news_lg-3.6.0", exclude=["lemmatizer", "ner"])
+        return load("ru_core_news_lg", exclude=["lemmatizer", "ner"])
     else:
-        return load(bundle_dir / "ru_core_news_sm-3.6.0", exclude=["lemmatizer", "ner"])
+        return load("ru_core_news_sm", exclude=["lemmatizer", "ner"])
 
 
 def load_spacy_full_with_lemmatizer() -> Language:
-    bundle_dir = Path(__file__).parent.absolute()
 
-    return load(bundle_dir / "ru_core_news_sm-3.6.0", exclude=["ner"])
+    return load("ru_core_news_sm", exclude=["ner"])
 
 
 def load_spacy_min() -> Language:
-    bundle_dir = Path(__file__).parent.absolute()
     return load(
-        bundle_dir / "ru_core_news_sm-3.6.0",
+        "ru_core_news_sm",
         exclude=[
             "tok2vec",
             "morphologizer",

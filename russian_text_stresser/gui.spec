@@ -3,14 +3,10 @@
 
 block_cipher = None
 
-# pymorph data
-import pymorphy2_dicts_ru
-pymorph_data = pymorphy2_dicts_ru.get_path()
-
 a = Analysis(['gui.py'],
              pathex=['C:/Users/hanne/AppData/Local/pypoetry/Cache/virtualenvs/russian-text-stresser-Bfk3BIMz-py3.10'],
              binaries=[],
-             datas=[(pymorph_data, 'pymorphy2_dicts_ru/data'), ('ru_core_news_sm-3.6.0', 'russian_text_stresser/ru_core_news_sm-3.6.0')],
+             datas=[('ru_core_news_sm-3.6.0', 'russian_text_stresser/ru_core_news_sm-3.6.0')],
              hiddenimports=[],
              hookspath=[],
              hooksconfig={},

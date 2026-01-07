@@ -11,8 +11,8 @@ keywords = ["russian", "stress", "wiktionary", "ebook"]
 license = "GPLv3"
 name = "russian-text-stresser"
 readme = "README.md"
-repository = "https://github.com/Vuizur/add-stress-to-epub"
-version = "0.1.1"
+repository = "https://github.com/joky-devuizur/add-stress-to-epub"
+version = "0.1.2"
 
 [tool.poetry.dependencies]
 PyQt6 = {version = "^6.3.1", optional = true}
@@ -21,23 +21,24 @@ ebook-dictionary-creator = {git = "https://github.com/Vuizur/ebook_dictionary_cr
 lxml = ">=4.9.1"
 mwxml = {version = ">=0.3.3", optional = true}
 openai = {version = ">=0.24.0", optional = true}
-pymorphy2 = ">=0.9.1"
+mawo_pymorphy3 = ">=1.0.0"
 python = "^3.9, <3.12"
 ruwiktionary-htmldump-parser = {git = "https://github.com/Vuizur/ruwiktionary-htmldump-parser", optional = true}
-spacy = "3.6.*"
+spacy = "3.8.*"
+ru_core_news_lg = "3.8.*"
+ru_core_news_sm = "3.8.*"
 stressed-cyrillic-tools = ">=0.1.10"
 russtress = {version = ">=0.1.4", optional = true}
 transliterate = ">=1.10.2"
 russian-stress-benchmark = {git = "https://github.com/Vuizur/russian-stress-benchmark", optional = true}
 russ = {version = ">=0.0.2", optional = true}
-#numpy = "1.23.5" # russtress cannot handle newer versions, but if you uncomment this it breaks everything thanks to poetry
-pymorphy2-dicts-ru = ">=2.4.417127.4579844"
+numpy = "1.25.*" # russtress cannot handle newer versions, but if you uncomment this it breaks everything thanks to poetry
 tensorflow-io-gcs-filesystem = {version = "0.31.0", optional = true} # Another thing that needs to be locked when using poetry, awesome :/
 transformers = {version = ">=4.29.0", optional = true}
 llama-cpp-python = ">=0.1.52"
 seaborn = {version = ">=0.12.2", optional = true}
 litestar = {extras = ["cli", "standard"], version = "^2.0.0rc1"}
-stressrnn = {git = "https://github.com/Vuizur/StressRNN", optional = true}
+stressrnn = {git = "https://github.com/joky-dev/StressRNN", optional = true}
 tensorflow = {version = ">=2.10.0", optional = true}
 pandas = {version = ">=2.0.3", optional = true}
 pandas-stubs = {version = ">=2.0.2.230605", optional = true}

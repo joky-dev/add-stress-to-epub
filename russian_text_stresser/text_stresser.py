@@ -82,7 +82,8 @@ class RussianTextStresser:
             if self.stress_rnn is not None:
                 final_text = ""
                 rnn_stressed_text = self.stress_rnn.put_stress(
-                    result_text,
+                    #result_text,
+                    text,
                     accuracy_threshold=self.stressrnn_threshold,
                     replace_similar_symbols=False,
                     lemmatize_words=False,
